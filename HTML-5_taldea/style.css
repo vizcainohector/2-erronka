@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    color: black;   
+    background-image: url(argazkiak/cortina_izquierda.jpg), url(argazkiak/cortina_derecha.jpg);
+    background-position: left top, right top;
+    background-repeat: no-repeat;
+    background-size: 229px 800px;
+    background-attachment: fixed;   
+    }
+.titulo {
+    font-size: 25px;
+    font-weight: bold;
+}
+.encabezado {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffb300;
+    }
+.encabezado a:hover {
+    background: rgb(187, 132, 22);
+}
+.menu {
+    list-style-type: none;
+    gap: 20px;
+    display: flex;
+    justify-content: end;
+    }
+.testua {
+    text-align: center;
+    font-size: 20px;
+    color: black;
+    }
+.pelis {
+    display: flex;
+    justify-content: center;
+    margin: 75px;
+}
+.footer {
+    max-width: 1072px;
+    margin: 0 auto;
+    background-color: #ffb300;
+    background-size: cover;
+}
+a {
+    text-decoration: none;
+    color: black;
+    }
+img {
+    max-width: 200px;
+    max-height: 300px;
+}
