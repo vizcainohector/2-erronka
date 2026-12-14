@@ -15,7 +15,7 @@ body {
 .encabezado {
     max-width: 1000px;
     margin: 0 auto;
-    padding: 35px;
+    padding: 28px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -38,10 +38,12 @@ body {
 .pelis {
     display: flex;
     justify-content: center;
-    margin: 75px;
+    margin: 70px auto;
+    border: 5px #ffb300 solid;
+    width: fit-content;
 }
 .footer {
-    max-width: 1072px;
+    max-width: 1065px;
     margin: 0 auto;
     background-color: #ffb300;
     background-size: cover;
