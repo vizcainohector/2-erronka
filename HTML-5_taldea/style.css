@@ -42,6 +42,12 @@ body {
     border: 5px #ffb300 solid;
     width: fit-content;
 }
+.harpidetza-blokea {
+    display: flex;
+    justify-content: center;
+    background-color: #ffb300;
+    gap: 20px;
+}
 .footer {
     max-width: 1065px;
     margin: 0 auto;
