@@ -6,7 +6,8 @@ body {
     background-position: left top, right top;
     background-repeat: no-repeat;
     background-size: 229px 800px;
-    background-attachment: fixed;   
+    background-attachment: fixed; 
+    background-color: #f5f5f5;
     }
 .titulo {
     font-size: 25px;
@@ -26,6 +27,7 @@ body {
 }
 .menu {
     list-style-type: none;
+    font-weight: bold;
     gap: 20px;
     display: flex;
     justify-content: end;
@@ -38,15 +40,26 @@ body {
 .pelis {
     display: flex;
     justify-content: center;
-    margin: 70px auto;
+    margin: 50px auto;
     border: 5px #ffb300 solid;
     width: fit-content;
+    border-radius: 7px;
 }
 .harpidetza-blokea {
     display: flex;
     justify-content: center;
-    background-color: #ffb300;
-    gap: 20px;
+    gap: 30px;
+    max-width: 1050px;
+    margin: 50px auto;
+}
+.harpidetza {
+    padding: 20px;
+    background-color:  #ffb300;
+    max-width: 200px;
+    border-radius: 10px;
+}
+.harpidetza:hover {
+    transform: scale(1.05);
 }
 .footer {
     max-width: 1065px;
