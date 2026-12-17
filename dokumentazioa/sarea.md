@@ -59,6 +59,6 @@ title: sareak
 
  - urrengo irudi honetan ikusten da 192.168.20.0/27 sarean konekatutako gailu bat ping egiten interneteko zerbitzarira:
   ![ping20](../dokumentazioa/sarea-argazkiak/ping20.png)
-  
+
 
   
