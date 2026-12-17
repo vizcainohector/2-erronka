@@ -1,7 +1,12 @@
+---
+layout: page
+title: sareak
+---
 
-# Sare mapa
 
-- Gure egin beharra 4 sare egitea zen, gure kasuan egitura hau izan da:
+## Sare mapa
+
+- Gure egin beharra 4 sare egitea zen, gure kasuan egitura hau izan da: 
 
 ![sare_mapa](../dokumentazioa/sarea-argazkiak/sare%20mapa.png)
 
