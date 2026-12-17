@@ -9,12 +9,12 @@
 
 Gure proiektuaren atal tekniko guztiak Markdown formatuan dokumentatuta daude **`dokumentazioa/`** karpetan:
 
-* 📌 **[Sarrera Nagusia eta Proiektuaren Laburpena](dokumentazioa/Sarrera.md)**
+* 📌 **[Sarrera Nagusia eta Proiektuaren Laburpena](dokumentazioa/arrera.md)**
 * 🖥️ **[Sistema Eragileak (Windows Server, RAID, IIS, Babeskopiak)](dokumentazioa/sistemak.md)**
-* 🗄️ **[Datu-Baseak (Streaming Plataforma, E-R, ISA, 3FN, Access)](<dokumentazioa/Datu base.md>)**
+* 🗄️ **[Datu-Baseak (Streaming Plataforma, E-R, ISA, 3FN, Access)](<dokumentazioa/datu base.md>)**
 * 🌐 **[Sareak (Sare mapa, router konfigurazioa, nat)](dokumentazioa/sarea.md)**
-* ☁️ **[Digitalizazioa (GitHub Projects)](dokumentazioa/Digitalizazioa.md)**
-* 🎨 **[Markatze Lengoaiak (HTML5, CSS3, Irisgarritasuna, JS,)](<dokumentazioa/Markatze lengoaia.md>)**
+* ☁️ **[Digitalizazioa (GitHub Projects)](dokumentazioa/digitalizazioa.md)**
+* 🎨 **[Markatze Lengoaiak (HTML5, CSS3, Irisgarritasuna, JS,)](<dokumentazioa/markatze lengoaia.md>)**
 
 ---
 
