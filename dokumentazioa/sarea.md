@@ -1,3 +1,7 @@
+---
+layout: page
+title: sareak
+---
 
 # Sare mapa
 
