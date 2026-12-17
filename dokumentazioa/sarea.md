@@ -40,7 +40,7 @@ title: sareak
 ### Syslink(20 bezeroko wifia)
 
  - Syslink-aren konfigurazioa oso antzekoa izan da, kasu honetan ere reseteatu genuen eta admin(user), admin(pasahitz) ekin sartu ginen:
- ![login2](../dokumentazioa/sarea-argazkiak/login2.jpg)
+ ![login2](../dokumentazioa/sarea-argazkiak/linksys login.png)
 
  - Barruan Mercusys-arekin bezala IP estatikoa maskara eta gateway-a konfiguratu genuen:
  ![linksys1](../dokumentazioa/sarea-argazkiak/bezero1.png)
@@ -54,7 +54,11 @@ title: sareak
 
  ### - *sarea probatzeko ping ak egin ginuzen mutur batetik bestera:*
 
- - hemen ikusten da 192.168.10.0/27 sarera konektatutako gailu bat interneteko zerbitzariari ping egiten:
+ - hemen ikusten da 192.168.10.0/28 sarera konektatutako gailu bat interneteko zerbitzariari ping egiten:
   ![ping10](../dokumentazioa/sarea-argazkiak/ping%2010.png)
+
+ - urrengo irudi honetan ikusten da 192.168.20.0/27 sarean konekatutako gailu bat ping egiten interneteko zerbitzarira:
+  ![ping20](../dokumentazioa/sarea-argazkiak/ping20.png)
+  
 
   
