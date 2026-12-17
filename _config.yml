@@ -1,0 +1,11 @@
+title: Erronka 2 - Dokumentazioa
+description: Erronka 2 proiektuaren dokumentazio teknikoa eta ikasgaien laburpena.
+theme: minima
+
+header_pages:
+  - Dokumentazioa/Sarrera.md
+  - Dokumentazioa/Datu-base.md
+  - Dokumentazioa/Digitalizazioa.md
+  - Dokumentazioa/Markatze-lengoaia.md
+  - Dokumentazioa/sarea.md
+  - Dokumentazioa/sistemak.md
