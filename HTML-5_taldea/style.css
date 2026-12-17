@@ -71,6 +71,15 @@ body {
 .alokatu:hover {
     transform: scale(1.05);
 }
+table {
+    width: 1010px;
+    border-collapse: collapse;
+    border: 5px solid #ffb300;
+    margin: 50px auto;
+}
+th ,td{
+    border: 1px solid black;
+}
 .footer {
     max-width: 1065px;
     margin: 0 auto;
@@ -84,4 +93,14 @@ a {
 img {
     max-width: 200px;
     max-height: 300px;
+}
+@media (max-width: 1024px) {
+  .container {
+    width: 95%;
+  }
+}
+@media (max-width: 768px) {
+  .container {
+    width: 92%;
+  }
 }
