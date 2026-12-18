@@ -5,7 +5,7 @@ title: sistemak
 
 # Sistema Eragileak — 5TALDE.lan
 
-## 1. RAID 5 eta Babeskopiak (IE3)
+## 1. RAID 5 eta Babeskopiak
 
 ### RAID 5
 Zerbitzaria (`DC1.5TALDE.lan`) VirtualBox-en muntatu dugu eta bi sare-txartel jarri dizkiogu:
@@ -33,7 +33,7 @@ Proba egiteko, `TEKNIKOAK` karpetatik karpeta bat ezabatu dugu eta gero **Recove
 
 ---
 
-## 2. Domeinua, Antolakuntza Unitateak eta Urrutiko Kudeaketa (IE4)
+## 2. Domeinua, Antolakuntza Unitateak eta Urrutiko Kudeaketa
 
 ### Domeinua eta bezeroa
 AD DS eta DNS rolak instalatu ditugu **`5TALDE.lan`** domeinua sortzeko. Ondoren, bezeroa (`DESKTOP-5CQB321`) `5T` sarean jarri dugu (`192.168.67.110`, DNS `192.168.67.104`) eta domeinura sartu dugu.
@@ -60,7 +60,7 @@ Zerbitzaria beste ekipo batetik urrutitik kudeatzeko konexioa prestatu eta proba
 
 ---
 
-## 3. Karpeta partekatuak, baimenak eta GPO direktibak (IE5)
+## 3. Karpeta partekatuak, baimenak eta GPO direktibak
 
 ### Karpetak eta baimenak
 Departamentu bakoitzarentzat karpeta bat partekatu dugu zerbitzarian, partekatze- eta NTFS baimenak taldeka jarriz. Baimena duen erabiltzailearekin sartu gara eta baimenik ez duenarekin errorea ematen duela egiaztatu dugu.
@@ -79,7 +79,7 @@ GPOak sortu ditugu saio-hasierako mezua jartzeko, segurtasun-murrizketak aplikat
 
 ---
 
-## 4. Monitorizazioa eta alertak (IE6)
+## 4. Monitorizazioa eta alertak
 
 **Performance Monitor (`perfmon`)** erabiliz CPU, RAM, diskoa eta sarea monitorizatu ditugu eta muga-alertak jarri ditugu. Gero CPU-a muga horretatik gora igo dugu eta **Event Viewer**-en alerta saltatu dela ikusi dugu (`Event ID 2031`).
 
@@ -88,7 +88,7 @@ GPOak sortu ditugu saio-hasierako mezua jartzeko, segurtasun-murrizketak aplikat
 
 ---
 
-## 5. WSUS eta WDS zerbitzuak (IE8)
+## 5. WSUS eta WDS zerbitzuak
 
 ### WSUS
 **WSUS** instalatu dugu, `Bezeroak` taldea sortu dugu eta **`GPO WSUS`** aplikatu dugu `EKIPOAK` UAn (`http://192.168.67.104:8530`). Bezeroan `gpresult` bidez egiaztatu dugu eta WSUS kontsolan `DESKTOP-5CQB321` agertzen dela ikusi dugu.
