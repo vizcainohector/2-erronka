@@ -1,3 +1,8 @@
+---
+layout: page
+title: sistemak
+---
+
 # Sistema Eragileak — 5TALDE.lan
 
 ## 1. RAID 5 eta Babeskopiak (IE3)

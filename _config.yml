@@ -1,0 +1,11 @@
+title: Erronkaflix + video
+description: Erronka 2 proiektuaren dokumentazio teknikoa eta ikasgaien laburpena.
+theme: minima
+
+header_pages:
+  - dokumentazioa/sarrera.md
+  - dokumentazioa/datu-base.md
+  - dokumentazioa/digitalizazioa.md
+  - dokumentazioa/markatze-lengoaia.md
+  - dokumentazioa/sarea.md
+  - dokumentazioa/sistemak.md
