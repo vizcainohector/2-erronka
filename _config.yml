@@ -4,8 +4,8 @@ theme: minima
 
 header_pages:
   - dokumentazioa/sarrera.md
-  - dokumentazioa/datu-base.md
+  - dokumentazioa/datu-basea.md
   - dokumentazioa/digitalizazioa.md
   - dokumentazioa/markatze-lengoaia.md
   - dokumentazioa/sarea.md
-  - dokumentazioa/sistemak.md
+  - dokumentazioa/sistema.md
