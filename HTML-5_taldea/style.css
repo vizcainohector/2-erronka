@@ -97,13 +97,3 @@ img {
     max-width: 12rem;
     max-height: 18rem;
 }
-@media (max-width: 1024px) {
-  .container {
-    width: 95%;
-  }
-}
-@media (max-width: 768px) {
-  .container {
-    width: 92%;
-  }
-}
