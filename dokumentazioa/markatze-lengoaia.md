@@ -2,144 +2,75 @@
 layout: page
 title: markatze-lengoaia
 ---
-# Markatze lengoaia dokumentazioa
+# Webgunea dokumentazioa
 
-## Sarrera
+## Webgunearen orrialdeak
 
-Lan honetan Erronkaflik + video webgunea aurkezten da. Webgunean filmak eta serieak ikusteko aukera dago, eta erabiltzaileak harpidetza edo film | serie bat alokatzeko aukera du.
+Gure webguneak filmak eta serieak ikusteko erabiltzen da. Webgunea 4 pagina ditu bakoitzak menua bat footer bat eta orri bakoitzaren informazioa azaltzen da.
 
-Webgunea HTML, CSS eta JavaScript erabiliz egin da. HTML erabiliz orrialdearen edukia eta egitura sortu dira; CSS erabiliz, itxura eta antolaketa landu dira; eta JavaScript erabiliz, erabiltzailearekin elkarreragiten duten funtzio batzuk gehitu dira.
+- Sarrera: Harpidetzeko informazioa eta plan desberdinak agertzen da, film edo serie batzuk alokatzeko informazioa agertzen da eta film apigarri batzuk agertzen dira.
 
-## Webgunearen orrialde nagusiak
+- Pelikulak: Akzioko filmak, adin guztientzako filmak eta beldurrezko fimlak agertzen dira.
 
-Webguneak hainbat atal ditu: hasierako orrialdea, filmak, serieak eta gai sozialei buruzko filmak | serieak. Orrialde guztietan goiko goiburua nabigazio-menua eta footer-a erabiltzen dira, webgunean erraz mugitzeko.
+- Serieak: Akzioko serieak, adin guztientzako serieak eta beldurrzko seriak azaltzen dira.
 
-###  Hasierako orrialdea
+- Gai sozialak: gai sozialei buruzko filmak eta serieak agertzen dira, bakoitzak balorazio taula batekin
 
-Hasierako orrialdean harpidetza-planak eta alokairuaren atala agertzen dira. Plan desberdinen informazioa ikus dezake eta film | serie apaigarri batzuk agertzen dira.
+### Hasierako orrialdea
+![Hasierako orrialdea](markatz-lengoaia-argazkiak/index_pagina.png)
 
-![Hasierako orrialdea](index_pagina.png)
+### Filmak
+![Filmen orrialdea](markatz-lengoaia-argazkiak/peikulak_pagina.png)
 
-### 2.2. Filmen orrialdea
+### Telesailak
+![Telesailen orrialdea](markatz-lengoaia-argazkiak/serieen_pagina.png)
 
-Atal honetan akziozko filmak agertzen dira, irudien bidez aurkeztuta. Irudi bakoitzak film baten kartela erakusten du.
+### Gai sozialak
+![Gai sozialei buruzko orrialdea](markatz-lengoaia-argazkiak/gai_soziale_pagina.png)
 
-![Filmen orrialdea](peikulak_pagina.png)
+## 2. HTML
 
-### 2.3. Telesailen orrialdea
+HTML erabili da orrialdeen egitura sortzeko. Izenburuak, menuak, estekak, irudiak eta taulak erabili dira.
 
-Orrialde honetan akziozko telesailen kartelak erakusten dira. Horri esker, erabiltzaileak telesailen edukia modu bisualean ikus dezake.
+### Izenburuak
+![H1](markatz-lengoaia-argazkiak/h1.png)
+![H2](markatz-lengoaia-argazkiak/h2.png)
 
-![Telesailen orrialdea](serieen_pagina.png)
+### Menua eta footer
+![Menua](markatz-lengoaia-argazkiak/menua.png)
+![Footer-a](markatz-lengoaia-argazkiak/footer.png)
 
-### 2.4. Gai sozialei buruzko filmen orrialdea
+### barneko estekak eta kanpoko estekak
+![Barneko estekak](markatz-lengoaia-argazkiak/barneko_linkak.png)
+![Kanpoko estekak](markatz-lengoaia-argazkiak/kanpoko_linkak.png)
 
-Atal honetan gai sozialei buruzko filmak aurkezten dira. Irudiez gain, filmen inguruko informazioa biltzen duen taula bat ere badago.
+### Irudiak eta taulak
+![HTML irudiak](markatz-lengoaia-argazkiak/irudiak_html.png)
+![Taula](markatz-lengoaia-argazkiak/tabla.png)
 
-![Gai sozialei buruzko filmen orrialdea](gai_soziale_pagina.png)
+## 3. CSS diseinua
 
-## 3. HTML elementuak
+CSS erabili da koloreak, letra-tipoa, ertzak, elementuen kokapena zehazteko eta hainbat gauzak egiteko.
 
-HTML dokumentuaren egitura sortzeko erabili da. Orrialdeetan hainbat etiketa erabili dira, edukia antolatzeko eta nabigazioa errazteko.
+### Letra mota eta fondoa 
+![Letra eta fondoa](markatz-lengoaia-argazkiak/letra_eta_fondoa.png)
 
-### 3.1. Izenburua
+### Border eta botoi itxurako elementuak
+![Border](markatz-lengoaia-argazkiak/border.png)
+![Botoien itxura](markatz-lengoaia-argazkiak/botoi_itxura.png)
 
-`<h1>` eta `<h2>` etiketak erabili dira izenburuak jartzeko. `<h1>` etiketa izenburu nagusietarako erabili da, eta `<h2>` azpiatal edo atal txikiagoetarako.
+### Felxbox (diplay, flex eta flex wrap)
+![Flexbox](markatz-lengoaia-argazkiak/flex.png)
 
-![H1 adibidea](h1.png)
 
-![H2 adibidea](h2.png)
+## 4. JavaScript
 
-### 3.2. Nabigazio-menua
+JavaScript erabili da harpidetza eta alokairu aukeretan erabiltzaileari galderak egiteko eta mezuak erakusteko.
 
-Goiko menuan webguneko orrialde desberdinetara joateko estekak daude. Menua `<header>`, `<nav>` edo zerrenda-elementuen bidez antolatu da, eta estekek `href` atributua erabiltzen dute.
+### Harpidetza
+![Harpidetza kodea](markatz-lengoaia-argazkiak/harpidatzeko_script.png)
+![Harpidetza alerta](markatz-lengoaia-argazkiak/harpidatzeko_alert.png)
 
-![Menuaren HTML kodea](menua.png)
-
-### 3.3. Barneko estekak
-
-Barneko estekek webgune bereko beste HTML orrialde batera eramaten dute. Adibidez, menuan `index.html`, `peikulak.html` edo `serieak.html` bezalako fitxategietara joateko estekak daude.
-
-![Barneko esteken adibidea](barneko_linkak.png)
-
-### 3.4. Kanpoko estekak
-
-Kanpoko estekek beste webgune batzuetara eramaten dute erabiltzailea. Adibidez, film bati buruzko informazio gehiago ikusteko kanpoko orrialde batera joan daiteke.
-
-![Kanpoko esteken adibidea](kanpoko_linkak.png)
-
-### 3.5. Irudiak
-
-`<img>` etiketa erabili da filmen eta telesailen kartelak erakusteko. `src` atributuak irudiaren kokapena adierazten du, eta `alt` atributuak irudiaren ordezko testua ematen du.
-
-![HTMLko irudien kodea](irudiak_html.png)
-
-### 3.6. Taulak
-
-Taulak erabiliz, filmen informazioa lerro eta zutabeetan antolatu da. Horrela, datuak modu ordenatuan eta erraz irakurtzeko moduan erakusten dira.
-
-![Taularen HTML kodea](tabla.png)
-
-## 4. CSS diseinua
-
-CSS erabili da webgunearen itxura aldatzeko: koloreak, letra-tipoak, atzeko irudiak, ertzak eta elementuen kokapena.
-
-### 4.1. Letra-tipoa eta atzeko planoa
-
-Orrialdearen letra-tipoa Arial da. Atzeko planoan kolore argia eta alboetan gortinen irudiak erabili dira. Horrek webguneari itxura berezia ematen dio.
-
-![Letra eta atzeko planoaren CSS kodea](letra_eta_fondoa.png)
-
-### 4.2. Ertzak
-
-`border` propietatea erabiliz, elementuen inguruan ertzak gehitu dira. `border-radius` propietateak ertzak biribiltzeko balio du.
-
-![Border CSS kodea](border.png)
-
-### 4.3. Botoien itxura
-
-Harpidetza-planak kolore horiko kutxetan erakusten dira. Kutxek diseinu antzekoa dute eta informazioa argiago ikusteko balio dute.
-
-![Harpidetza-planen itxura](botoi_itxura.png)
-
-### 4.4. Flexbox
-
-`display: flex` erabiliz, elementuak lerrokatu eta edukiontzi baten barruan antolatu daitezke. Propietate horri esker, webguneko elementuen kokapena eta banaketa kontrolatu da.
-
-![Flexbox erabileraren CSS kodea](flex.png)
-
-### 4.5. Footer-a
-
-Orrialdearen beheko aldean footer-a dago. Bertan harremanetarako informazioa eta beste esteka batzuk agertzen dira.
-
-![Footer-aren HTML kodea](footer.png)
-
-## 5. JavaScript funtzioak
-
-JavaScript erabili da erabiltzaileak harpidetza edo alokairua aukeratzen duenean elkarrizketa-koadroak agertzeko. `prompt()` funtzioak erabiltzaileari datu bat sartzeko eskatzen dio, eta `alert()` funtzioak mezu bat erakusten du.
-
-### 5.1. Harpidetza
-
-Harpidetza egiteko scriptak erabiltzaileari nahi duen harpidetza mota eta beharrezko datuak eskatzen dizkio. Sartutako datuen arabera, egiaztapenak egiten dira eta dagokion mezua erakusten da.
-
-![Harpidetza JavaScript kodea](harpidatzeko_script.png)
-
-Harpidetza-prozesuan agertzen den alertaren adibidea:
-
-![Harpidetza alertaren adibidea](harpidatzeko_alert.png)
-
-### 5.2. Alokairua
-
-Alokairuaren scriptak erabiltzaileari zer film edo telesail alokatu nahi duen galdetzen dio. Ondoren, aukeratutako datuak egiaztatu eta emaitzaren araberako mezua erakusten du.
-
-![Alokairuaren JavaScript kodea](alokatzeko_script.png)
-
-Alokairua egiteko prozesuan agertzen den alertaren adibidea:
-
-![Alokairu alertaren adibidea](alokatzeko_alert.png)
-
-## 6. Ondorioa
-
-Lan honen bidez HTML, CSS eta JavaScript erabiliz web-orri bat sortu da. HTMLrekin edukia eta egitura antolatu dira; CSSrekin diseinua eta elementuen kokapena landu dira; eta JavaScriptekin erabiltzaileak harpidetza eta alokairua egiteko elkarreragina gehitu da.
-
-Horrela, hainbat orrialde dituen webgune bat osatu da, menu baten bidez nabigatzeko eta film zein telesailen informazioa ikusteko.
+### Alokairua
+![Alokairu kodea](markatz-lengoaia-argazkiak/alokatzeko_script.png)
+![Alokairu alerta](markatz-lengoaia-argazkiak/alokatzeko_alert.png)
